@@ -1,0 +1,6 @@
+{
+  "name": "SIMPATI-HI Disnakertrans Kabupaten Mesuji",
+  "description": "Sistem Informasi dan Administrasi Pelayanan Hubungan Industrial Dinas Tenaga Kerja dan Transmigrasi Kabupaten Mesuji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
